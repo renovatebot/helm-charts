@@ -269,6 +269,9 @@ dnsConfig: {}
 # -- Configure pod DNS policy
 dnsPolicy: ''
 
+# -- Priority class name for the cronjob pod
+priorityClassName: ''
+
 # -- Pod-level security-context
 securityContext: {}
 
