@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v7.0.1
+        uses: actions/checkout@v7.0.1 # zizmor: ignore[artipacked] chart-releaser pushes the charts with the checkout credentials
         with:
           fetch-depth: 0
 
@@ -72,6 +72,7 @@ jobs:
         uses: actions/checkout@v7.0.1
         with:
           ref: gh-pages # pushed by chart releaser
+          persist-credentials: false
 
       - name: Setup Pages
         uses: actions/configure-pages@v6.0.0
