@@ -20,7 +20,7 @@ RUN install-tool kind v0.33.0
 RUN install-tool helm v3.22.1
 
 # renovate: datasource=github-releases packageName=norwoodj/helm-docs
-RUN install-tool helm-docs 1.14.2
+RUN install-tool helm-docs 1.15.0
 
 # renovate: datasource=github-releases packageName=yannh/kubeconform
 RUN install-tool kubeconform v0.8.0
